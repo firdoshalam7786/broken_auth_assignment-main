@@ -1,4 +1,4 @@
-{"message":"OTP sent","loginSessionId":"7nt61p"}
-{"message":"OTP verified","sessionId":"7nt61p"}
-{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImZpcmRvc2hhbGFtQGV4YW1wbGUuY29tIiwic2Vzc2lvbklkIjoiN250NjFwIiwiaWF0IjoxNzcwOTc5Njk1LCJleHAiOjE3NzA5ODA1OTV9.DeyhuRJ8uw7OsiBl8tNCnokZ0KDa2hX4-wHPWhkgUXM","expires_in":900}
-{"message":"Access granted","user":{"email":"firdoshalam@example.com","sessionId":"7nt61p","iat":1770979695,"exp":1770980595},"success_flag":"FLAG-ZmlyZG9zaGFsYW1AZXhhbXBsZS5jb21fQ09NUExFVEVEX0FTU0lHTk1FTlQ="}
+{"message":"OTP sent","loginSessionId":"ahvs5o"}
+{"message":"OTP verified","sessionId":"ahvs5o"}
+{"access_token":"eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImZpcmRvc2hhbGFtc0BleGFtcGxlLmNvbSIsInNlc3Npb25JZCI6ImFodnM1byIsImlhdCI6MTc3MDk4NDEzNCwiZXhwIjoxNzcwOTg1MDM0fQ.0oL-SoYZcYEXSIe34VEF57B5MSWkO9WOj8qbcaglgog","expires_in":900}
+{"message":"Access granted","user":{"email":"firdoshalams@example.com","sessionId":"ahvs5o","iat":1770984134,"exp":1770985034},"success_flag":"FLAG-ZmlyZG9zaGFsYW1zQGV4YW1wbGUuY29tX0NPTVBMRVRFRF9BU1NJR05NRU5U"}

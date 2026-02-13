@@ -7,7 +7,7 @@ const getSecretFromDB = async () => {
     );
   }
 
-  return process.env.APPLICATION_SECRET;
+  return process.env.firdosh_backend_secret_2026;
 };
 
 module.exports = { getSecretFromDB };
